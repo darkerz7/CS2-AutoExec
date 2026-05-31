@@ -1,5 +1,6 @@
 ﻿using CounterStrikeSharp.API;
 using CounterStrikeSharp.API.Core;
+using CounterStrikeSharp.API.Core.Attributes;
 using CounterStrikeSharp.API.Core.Attributes.Registration;
 using CounterStrikeSharp.API.Modules.Admin;
 using CounterStrikeSharp.API.Modules.Commands;
@@ -11,6 +12,7 @@ using static CounterStrikeSharp.API.Core.Listeners;
 
 namespace CS2_AutoExec
 {
+    [MinimumApiVersion(369)]
     public class AutoExec : BasePlugin
 	{
 		static ILogger? g_Logger;
@@ -22,7 +24,7 @@ namespace CS2_AutoExec
 		public override string ModuleName => "Auto Exec";
 		public override string ModuleDescription => "Automatically executes commands after events";
 		public override string ModuleAuthor => "DarkerZ [RUS]";
-		public override string ModuleVersion => "1.DZ.4.1";
+		public override string ModuleVersion => "1.DZ.5";
 		public override void Load(bool hotReload)
 		{
 			g_Logger = Logger;
